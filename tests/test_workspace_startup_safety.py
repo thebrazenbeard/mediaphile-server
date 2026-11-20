@@ -12,6 +12,8 @@ import re
 import unittest
 
 
+import utils.transport
+import utils.session
 ROOT = Path(__file__).resolve().parents[1]
 BLOCKED_GIT_BLOBS = {
     "31ce18eddf4c96c1a705dbceaec4304f953d4dc3",  # disguised .lkf
